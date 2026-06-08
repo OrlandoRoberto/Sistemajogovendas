@@ -1,0 +1,255 @@
+/* Checkout.css */
+
+.checkout-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.checkout-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.checkout-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.btn-voltar {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.checkout-main {
+  padding: 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.checkout-subtitulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+.checkout-carregando {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.checkout-resumo {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-resumo-titulo {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1rem;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #222222;
+}
+
+.checkout-imagem {
+  width: 60px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.checkout-info {
+  flex: 1;
+}
+
+.checkout-jogo-titulo {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.checkout-tipo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.checkout-tipo.compra {
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.checkout-tipo.aluguel {
+  color: #A9A9A9;
+  background-color: rgba(169, 169, 169, 0.1);
+}
+
+.checkout-preco {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #222222;
+}
+
+.checkout-total span {
+  font-size: 16px;
+  color: #A9A9A9;
+}
+
+.checkout-total strong {
+  font-size: 22px;
+  color: #01D1A6;
+}
+
+.checkout-pagamento {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.checkout-opcao {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+  color: #A9A9A9;
+  cursor: pointer;
+}
+
+.checkout-opcao input[type="radio"] {
+  accent-color: #01D1A6;
+  width: 16px;
+  height: 16px;
+}
+
+.btn-finalizar {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-finalizar:hover {
+  opacity: 0.85;
+}
+
+/* Tela de sucesso */
+.checkout-sucesso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.checkout-icone {
+  font-size: 64px;
+  margin-bottom: 1rem;
+}
+
+.checkout-sucesso h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem;
+}
+
+.checkout-sucesso p {
+  font-size: 16px;
+  color: #A9A9A9;
+  margin: 0 0 2rem;
+}
+
+.btn-continuar {
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-continuar:hover {
+  opacity: 0.85;
+}
+
+.checkout-sucesso-botoes {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-inicio {
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-inicio:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}

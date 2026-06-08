@@ -1,0 +1,151 @@
+/* Login.css */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+}
+
+.login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.login-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.btn-voltar-login {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar-login:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.login-form {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #222222;
+  padding: 2rem;
+  width: 100%;
+  max-width: 460px;
+  margin: 2rem auto;
+  box-sizing: border-box;
+}
+
+.login-titulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.login-subtitulo {
+  font-size: 14px;
+  color: #A9A9A9;
+  margin: 0 0 1.75rem;
+}
+
+.campo {
+  margin-bottom: 1.1rem;
+}
+
+.campo label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #A9A9A9;
+  margin-bottom: 5px;
+}
+
+.campo input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  font-size: 14px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.campo input:focus {
+  border-color: #01D1A6;
+  box-shadow: 0 0 0 3px rgba(1, 209, 166, 0.1);
+}
+
+.campo input.input-erro {
+  border-color: #e24b4a;
+}
+
+.campo input.input-erro:focus {
+  box-shadow: 0 0 0 3px rgba(226, 75, 74, 0.1);
+}
+
+.mensagem-erro {
+  display: block;
+  font-size: 12px;
+  color: #e24b4a;
+  margin-top: 4px;
+}
+
+.btn-entrar {
+  width: 100%;
+  padding: 11px;
+  margin-top: 0.5rem;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-entrar:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.btn-entrar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.link-cadastro {
+  text-align: center;
+  font-size: 13px;
+  color: #A9A9A9;
+  margin: 1rem 0 0;
+}
+
+.link-cadastro a {
+  color: #01D1A6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link-cadastro a:hover {
+  text-decoration: underline;
+}

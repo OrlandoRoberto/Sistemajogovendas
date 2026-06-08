@@ -1,0 +1,278 @@
+/* Biblioteca.css */
+
+.biblioteca-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.biblioteca-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.biblioteca-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.biblioteca-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.biblioteca-usuario {
+  color: #A9A9A9;
+  font-size: 14px;
+}
+
+.btn-voltar {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.biblioteca-main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.biblioteca-subtitulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 2rem;
+}
+
+.biblioteca-carregando {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.biblioteca-vazio {
+  text-align: center;
+  color: #A9A9A9;
+  margin-top: 4rem;
+}
+
+.biblioteca-vazio p {
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.btn-explorar {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-explorar:hover {
+  opacity: 0.85;
+}
+
+.biblioteca-secao {
+  margin-bottom: 3rem;
+}
+
+.biblioteca-secao-titulo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #222222;
+}
+
+.biblioteca-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.biblioteca-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #222222;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.biblioteca-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(1, 209, 166, 0.15);
+  border-color: #01D1A6;
+}
+
+.biblioteca-imagem {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.biblioteca-info {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.biblioteca-jogo-titulo {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.biblioteca-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.biblioteca-badge.compra {
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.biblioteca-badge.aluguel {
+  color: #A9A9A9;
+  background-color: rgba(169, 169, 169, 0.1);
+}
+
+.btn-jogar {
+  width: 100%;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  margin-top: 0.25rem;
+}
+
+.btn-jogar:hover {
+  opacity: 0.85;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-jogar {
+  background: #111111;
+  border: 1px solid #01D1A6;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-jogar-imagem {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.modal-jogar-titulo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+.modal-jogar-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.modal-jogar-loading p {
+  font-size: 13px;
+  color: #A9A9A9;
+}
+
+.loading-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #222222;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.loading-progress {
+  height: 100%;
+  width: 0%;
+  background-color: #01D1A6;
+  border-radius: 3px;
+  animation: loading 2s ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% { width: 0%; }
+  50% { width: 80%; }
+  100% { width: 100%; }
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: transparent;
+  border: none;
+  color: #A9A9A9;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.modal-fechar:hover {
+  color: #ffffff;
+}
+
+.biblioteca-expiracao {
+  font-size: 11px;
+  color: #e24b4a;
+  font-weight: 500;
+}

@@ -1,0 +1,236 @@
+/* Perfil.css */
+
+.perfil-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.perfil-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.perfil-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.btn-voltar {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.perfil-main {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.perfil-subtitulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+.perfil-card {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.perfil-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #01D1A6;
+  color: #000000;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perfil-dados {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.perfil-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.perfil-label {
+  font-size: 12px;
+  color: #A9A9A9;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.perfil-valor {
+  font-size: 15px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.perfil-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn-alterar-senha {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  text-align: left;
+}
+
+.btn-alterar-senha:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.btn-excluir-conta {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e24b4a;
+  background-color: transparent;
+  border: 1px solid #e24b4a;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  text-align: left;
+}
+
+.btn-excluir-conta:hover {
+  background-color: rgba(226, 75, 74, 0.1);
+}
+
+/* Modal excluir */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-excluir {
+  background: #111111;
+  border: 1px solid #e24b4a;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.modal-excluir-titulo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #e24b4a;
+  margin: 0 0 1rem;
+}
+
+.modal-excluir-texto {
+  font-size: 14px;
+  color: #A9A9A9;
+  margin: 0 0 0.75rem;
+}
+
+.modal-excluir-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  font-size: 14px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: #ffffff;
+  outline: none;
+  margin: 0.5rem 0 1.25rem;
+  transition: border-color 0.15s;
+}
+
+.modal-excluir-input:focus {
+  border-color: #e24b4a;
+}
+
+.modal-excluir-botoes {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-confirmar-excluir {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #e24b4a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-confirmar-excluir:hover {
+  opacity: 0.85;
+}
+
+.btn-cancelar {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #A9A9A9;
+  background-color: transparent;
+  border: 1px solid #A9A9A9;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-cancelar:hover {
+  background-color: rgba(169, 169, 169, 0.1);
+}

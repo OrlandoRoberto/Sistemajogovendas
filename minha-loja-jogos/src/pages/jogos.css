@@ -1,0 +1,347 @@
+/* Jogos.css */
+
+.jogos-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.jogos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.jogos-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.jogos-usuario {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #A9A9A9;
+  font-size: 14px;
+}
+
+.btn-sair {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-sair:hover {
+  opacity: 0.85;
+}
+
+.jogos-main {
+  padding: 2rem;
+}
+
+.jogos-carregando {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.jogos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.jogo-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #222222;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.jogo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(1, 209, 166, 0.15);
+  border-color: #01D1A6;
+}
+
+.jogo-imagem {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.jogo-info {
+  padding: 1rem;
+}
+
+.jogo-titulo {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 6px;
+}
+
+.jogo-descricao {
+  font-size: 13px;
+  color: #A9A9A9;
+  margin: 0 0 8px;
+}
+
+.jogo-genero {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.jogo-precos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.preco-compra {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.preco-aluguel {
+  font-size: 13px;
+  color: #A9A9A9;
+}
+
+.jogo-botoes {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-comprar {
+  flex: 1;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-comprar:hover {
+  opacity: 0.85;
+}
+
+.btn-alugar {
+  flex: 1;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-alugar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.btn-carrinho {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-carrinho:hover {
+  opacity: 0.85;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #111111;
+  border: 1px solid #01D1A6;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-titulo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 0.5rem;
+}
+
+.modal-texto {
+  font-size: 14px;
+  color: #A9A9A9;
+  margin: 0 0 1.5rem;
+}
+
+.modal-botoes {
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-btn-cadastro {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.modal-btn-cadastro:hover {
+  opacity: 0.85;
+}
+
+.modal-btn-login {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.modal-btn-login:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.modal-fechar {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: transparent;
+  border: none;
+  color: #A9A9A9;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.modal-fechar:hover {
+  color: #ffffff;
+}
+
+.btn-pedidos {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-pedidos:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.jogos-busca {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 0 2rem;
+}
+
+.input-busca {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px 16px;
+  font-size: 14px;
+  border: 1px solid #222222;
+  border-radius: 20px;
+  background: #1a1a1a;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input-busca:focus {
+  border-color: #01D1A6;
+  box-shadow: 0 0 0 3px rgba(1, 209, 166, 0.1);
+}
+
+.input-busca::placeholder {
+  color: #A9A9A9;
+}
+
+.jogos-nao-encontrado {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 4rem;
+}
+
+.jogos-nao-encontrado strong {
+  color: #ffffff;
+}
+
+.btn-perfil {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid #444444;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.btn-perfil:hover {
+  border-color: #01D1A6;
+  color: #01D1A6;
+}

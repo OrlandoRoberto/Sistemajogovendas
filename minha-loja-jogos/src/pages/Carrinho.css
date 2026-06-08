@@ -1,0 +1,210 @@
+/* Carrinho.css */
+
+.carrinho-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.carrinho-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.carrinho-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.carrinho-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.carrinho-usuario {
+  color: #A9A9A9;
+  font-size: 14px;
+}
+
+.btn-voltar {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.carrinho-main {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.carrinho-subtitulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+.carrinho-carregando {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.carrinho-vazio {
+  text-align: center;
+  color: #A9A9A9;
+  margin-top: 4rem;
+}
+
+.carrinho-vazio p {
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.btn-explorar {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-explorar:hover {
+  opacity: 0.85;
+}
+
+.carrinho-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.carrinho-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: border-color 0.2s;
+}
+
+.carrinho-item:hover {
+  border-color: #01D1A6;
+}
+
+.carrinho-imagem {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carrinho-info {
+  flex: 1;
+}
+
+.carrinho-jogo-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.carrinho-tipo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-bottom: 4px;
+}
+
+.carrinho-tipo.compra {
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.carrinho-tipo.aluguel {
+  color: #A9A9A9;
+  background-color: rgba(169, 169, 169, 0.1);
+}
+
+.carrinho-preco {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.btn-remover {
+  padding: 6px 10px;
+  font-size: 14px;
+  color: #e24b4a;
+  background-color: transparent;
+  border: 1px solid #e24b4a;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-remover:hover {
+  background-color: rgba(226, 75, 74, 0.1);
+}
+
+.carrinho-rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #222222;
+}
+
+.carrinho-total {
+  font-size: 18px;
+  color: #A9A9A9;
+}
+
+.carrinho-total strong {
+  color: #01D1A6;
+  font-size: 22px;
+}
+
+.btn-finalizar {
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-finalizar:hover {
+  opacity: 0.85;
+}

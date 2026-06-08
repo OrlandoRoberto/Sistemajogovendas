@@ -1,0 +1,211 @@
+/* Pedidos.css */
+
+.pedidos-container {
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.pedidos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111111;
+  border-bottom: 1px solid #01D1A6;
+  padding: 1rem 2rem;
+}
+
+.pedidos-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #01D1A6;
+  margin: 0;
+}
+
+.pedidos-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pedidos-usuario {
+  color: #A9A9A9;
+  font-size: 14px;
+}
+
+.btn-voltar {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: transparent;
+  border: 1px solid #01D1A6;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.pedidos-main {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pedidos-subtitulo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+}
+
+.pedidos-carregando {
+  text-align: center;
+  color: #A9A9A9;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.pedidos-vazio {
+  text-align: center;
+  color: #A9A9A9;
+  margin-top: 4rem;
+}
+
+.pedidos-vazio p {
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.btn-explorar {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  background-color: #01D1A6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-explorar:hover {
+  opacity: 0.85;
+}
+
+.pedidos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pedido-card {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+
+.pedido-card:hover {
+  border-color: #01D1A6;
+}
+
+.pedido-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #222222;
+}
+
+.pedido-numero {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-right: 1rem;
+}
+
+.pedido-data {
+  font-size: 13px;
+  color: #A9A9A9;
+}
+
+.pedido-direita {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pedido-status.pago {
+  font-size: 12px;
+  font-weight: 600;
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.pedido-total {
+  font-size: 16px;
+  font-weight: 700;
+  color: #01D1A6;
+}
+
+.pedido-itens {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pedido-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pedido-imagem {
+  width: 70px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.pedido-info {
+  flex: 1;
+}
+
+.pedido-jogo-titulo {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px;
+}
+
+.pedido-tipo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.pedido-tipo.compra {
+  color: #01D1A6;
+  background-color: rgba(1, 209, 166, 0.1);
+}
+
+.pedido-tipo.aluguel {
+  color: #A9A9A9;
+  background-color: rgba(169, 169, 169, 0.1);
+}
+
+.pedido-preco {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
